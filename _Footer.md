@@ -1,0 +1,1 @@
+[Installation](https://github.com/freedmo/Docker-Base/wiki/Installation)
