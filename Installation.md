@@ -8,9 +8,9 @@ Copy the `.env.dist` to `.env`, enter project name and path into `.env`.
 You can disable xdebug, pull request for missing configuration.
 
 # Renaming stuff
-Rename the service names `PROJECTNAME` to your project.
+Rename the service names `PROJECTNAME` to your project. See `Best practice`
 
-# Best practices
+# Best practice
 This a just suggestions.
 
 ## Renaming stuff
