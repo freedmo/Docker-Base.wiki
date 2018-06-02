@@ -7,6 +7,9 @@ Copy the `.env.dist` to `.env`, enter project name and path into `.env`.
 # PHP-FPM
 You can disable xdebug, pull request for missing configuration.
 
+# xdebug host address
+To get your host adress you need your DockerNat IPv4. You can get like `ipconfig` under windows.
+
 # Renaming stuff
 Rename the service names `PROJECTNAME` to your project. See `Best practice`
 
