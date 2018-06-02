@@ -10,6 +10,9 @@ You can disable xdebug, pull request for missing configuration.
 # Renaming stuff
 Rename the service names `PROJECTNAME` to your project. See `Best practice`
 
+# Update README.md
+To replace the default text.
+
 # Best practice
 This a just suggestions.
 
